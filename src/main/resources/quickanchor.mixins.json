@@ -2,6 +2,6 @@
   "required": true,
   "package": "dev.cpvp.quickanchor",
   "compatibilityLevel": "JAVA_25",
-  "client": ["AnchorMixin"],
+  "client": ["AnchorMixin", "DelayMixin"],
   "injectors": { "defaultRequire": 1 }
 }

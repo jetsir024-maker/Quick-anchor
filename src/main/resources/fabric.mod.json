@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "quickanchor",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Quick Anchor",
-  "description": "Clears a respawn anchor as soon as you detonate it.",
+  "description": "Clears a respawn anchor as soon as you detonate it, and uses anchors and glowstone every tick while held. Many servers ban this.",
   "environment": "client",
   "mixins": ["quickanchor.mixins.json"],
   "depends": { "fabricloader": ">=0.20.1", "minecraft": "26.4.1", "java": ">=25" }
